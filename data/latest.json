@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-11-29T07:15:09.798Z",
+  "updatedAt": "2026-11-29T20:26:36.494Z",
   "posts": [
+    {
+      "siteId": "niax",
+      "title": "和クレープ専門店「たばねのし」に冬季限定「雪うさぎ ～掛川抹茶と苺ショコラ～」が12/1から登場！「掛川抹茶ラテ ～苺とショコラ～」も",
+      "url": "https://kagoshimaniax.com/tabanenoshi-yukiusagi-2026/",
+      "date": "2026-11-30T05:00:00",
+      "excerpt": "和クレープ専門店「たばねのし」が、2026年12月1日（火）から冬季限定の和クレープ「雪うさぎ ～掛川抹茶と苺ショコラ～」と、ドリンク「掛川抹茶ラテ ～苺とショコラ～」を発売します。一部店舗を除く各店舗での販売です。",
+      "source": "rest"
+    },
+    {
+      "siteId": "niax",
+      "title": "２０２６年１１月に鹿児島にオープン・リニューアルしたお店まとめ",
+      "url": "https://kagoshimaniax.com/kagoshima-open202611/",
+      "date": "2026-11-29T23:00:00",
+      "excerpt": "どうも、僕です◯┓ １１月に鹿児島にオープン・リニューアルしたお店をご紹介していきます。ジャンルごとに「グルメ」「ショッピング」「宿泊」の順で、それぞれオープン日順に並べました。 １１月はなんといってもアミュの本館２階。",
+      "source": "rest"
+    },
+    {
+      "siteId": "niax",
+      "title": "鹿児島高専で「5号棟」の完成披露式典 高度情報専門人材を育てる新たな拠点が完成",
+      "url": "https://kagoshimaniax.com/kagoshima-kosen-5gotou-2026/",
+      "date": "2026-11-29T17:00:00",
+      "excerpt": "霧島市の鹿児島工業高等専門学校（鹿児島高専）が、2026年10月28日に「5号棟」の完成披露式典を開きました。大学・高専機能強化支援事業の支援を受けて整備された、高度情報専門人材育成の拠点です。",
+      "source": "rest"
+    },
     {
       "siteId": "news",
       "title": "【株式会社エーアイディー 鹿児島オフィス】カリモク家具鹿児島ショールームにて「太田宏介 絵画展」を開催",
@@ -87,30 +111,6 @@
       "url": "https://kagoshima.blog/kagoshima-2026-11-28-vision-seinan-cn/",
       "date": "2026-11-28T09:44:18",
       "excerpt": "・鹿児島県教育委員会 県立高校の将来ビジョン（案）への意見募集は12/25（金）まで ・鹿児島県 西南戦争150年シンポジウムは令和9年2/13（土）黎明館、申込は2/4必着 ・鹿児島県 カーボンニュートラルフェアinしぶしは12/6（日）志布志市開田の里公園",
-      "source": "rest"
-    },
-    {
-      "siteId": "niax",
-      "title": "志布志の煎茶「木魂（極）」が世界一！「THE LEAFIES 2026」で最高賞を受賞",
-      "url": "https://kagoshimaniax.com/wakoen-theleafies2026/",
-      "date": "2026-11-28T06:00:00",
-      "excerpt": "みなさんこんにちは、カゴシマニアックス編集部です。 英国で開催された国際的なお茶の品評会「THE LEAFIES International Tea Awards 2026」において、鹿児島県志布志市を拠点とする鹿児島堀",
-      "source": "rest"
-    },
-    {
-      "siteId": "niax",
-      "title": "ファミマ樋之口町がオープンしてたんで、ドラクエコラボスライムまんを",
-      "url": "https://kagoshimaniax.com/open-famimatenokuchi/",
-      "date": "2026-11-27T22:00:00",
-      "excerpt": "どうも、僕です◯┓ ２０２６年１１月２７日、鹿児島市樋之口町にファミリーマート樋之口町店がオープンするという情報をキャッチしました。天文館公園とヤキメシヤの真ん中と聞いていたのですが、あそこはファミマなかったか？うん、や",
-      "source": "rest"
-    },
-    {
-      "siteId": "niax",
-      "title": "センテラス天文館で大晦日カウントダウン「SPACE DISCO COUNTDOWN KAGOSHIMA 2026→2027」開催！マーク・パンサー（globe）出演、入場無料",
-      "url": "https://kagoshimaniax.com/space-disco-countdown-kagoshima-2026-2027/",
-      "date": "2026-11-27T17:00:00",
-      "excerpt": "2026年12月31日（木）21:00から、センテラス天文館1Fでカウントダウンイベント「SPACE DISCO COUNTDOWN KAGOSHIMA 2026 → 2027 supported by Pococha」が開かれます。UFO型DJブースが登場し、カウントダウンDJはマーク・パンサー（globe）。…",
       "source": "rest"
     },
     {
@@ -262,8 +262,32 @@
     "niax": {
       "ok": true,
       "source": "rest",
-      "fetchedAt": "2026-11-29T07:15:09.798Z",
+      "fetchedAt": "2026-11-29T20:26:36.494Z",
       "posts": [
+        {
+          "siteId": "niax",
+          "title": "和クレープ専門店「たばねのし」に冬季限定「雪うさぎ ～掛川抹茶と苺ショコラ～」が12/1から登場！「掛川抹茶ラテ ～苺とショコラ～」も",
+          "url": "https://kagoshimaniax.com/tabanenoshi-yukiusagi-2026/",
+          "date": "2026-11-30T05:00:00",
+          "excerpt": "和クレープ専門店「たばねのし」が、2026年12月1日（火）から冬季限定の和クレープ「雪うさぎ ～掛川抹茶と苺ショコラ～」と、ドリンク「掛川抹茶ラテ ～苺とショコラ～」を発売します。一部店舗を除く各店舗での販売です。",
+          "source": "rest"
+        },
+        {
+          "siteId": "niax",
+          "title": "２０２６年１１月に鹿児島にオープン・リニューアルしたお店まとめ",
+          "url": "https://kagoshimaniax.com/kagoshima-open202611/",
+          "date": "2026-11-29T23:00:00",
+          "excerpt": "どうも、僕です◯┓ １１月に鹿児島にオープン・リニューアルしたお店をご紹介していきます。ジャンルごとに「グルメ」「ショッピング」「宿泊」の順で、それぞれオープン日順に並べました。 １１月はなんといってもアミュの本館２階。",
+          "source": "rest"
+        },
+        {
+          "siteId": "niax",
+          "title": "鹿児島高専で「5号棟」の完成披露式典 高度情報専門人材を育てる新たな拠点が完成",
+          "url": "https://kagoshimaniax.com/kagoshima-kosen-5gotou-2026/",
+          "date": "2026-11-29T17:00:00",
+          "excerpt": "霧島市の鹿児島工業高等専門学校（鹿児島高専）が、2026年10月28日に「5号棟」の完成披露式典を開きました。大学・高専機能強化支援事業の支援を受けて整備された、高度情報専門人材育成の拠点です。",
+          "source": "rest"
+        },
         {
           "siteId": "niax",
           "title": "鹿児島王将餃子半額祭２０２６冬を「極担々麺」で締めくくる",
@@ -303,37 +327,13 @@
           "date": "2026-11-28T11:00:00",
           "excerpt": "どうも、僕です◯┓ 毎度おなじみセンテラス天文館、おじゃったもん屋さんの冬のメニューを食べてきました。鍋焼きうどんであります。 鍋焼きうどんシリーズ！AIクリエイティブが光るポスターです。実物と変わらないようにマジで気を",
           "source": "rest"
-        },
-        {
-          "siteId": "niax",
-          "title": "志布志の煎茶「木魂（極）」が世界一！「THE LEAFIES 2026」で最高賞を受賞",
-          "url": "https://kagoshimaniax.com/wakoen-theleafies2026/",
-          "date": "2026-11-28T06:00:00",
-          "excerpt": "みなさんこんにちは、カゴシマニアックス編集部です。 英国で開催された国際的なお茶の品評会「THE LEAFIES International Tea Awards 2026」において、鹿児島県志布志市を拠点とする鹿児島堀",
-          "source": "rest"
-        },
-        {
-          "siteId": "niax",
-          "title": "ファミマ樋之口町がオープンしてたんで、ドラクエコラボスライムまんを",
-          "url": "https://kagoshimaniax.com/open-famimatenokuchi/",
-          "date": "2026-11-27T22:00:00",
-          "excerpt": "どうも、僕です◯┓ ２０２６年１１月２７日、鹿児島市樋之口町にファミリーマート樋之口町店がオープンするという情報をキャッチしました。天文館公園とヤキメシヤの真ん中と聞いていたのですが、あそこはファミマなかったか？うん、や",
-          "source": "rest"
-        },
-        {
-          "siteId": "niax",
-          "title": "センテラス天文館で大晦日カウントダウン「SPACE DISCO COUNTDOWN KAGOSHIMA 2026→2027」開催！マーク・パンサー（globe）出演、入場無料",
-          "url": "https://kagoshimaniax.com/space-disco-countdown-kagoshima-2026-2027/",
-          "date": "2026-11-27T17:00:00",
-          "excerpt": "2026年12月31日（木）21:00から、センテラス天文館1Fでカウントダウンイベント「SPACE DISCO COUNTDOWN KAGOSHIMA 2026 → 2027 supported by Pococha」が開かれます。UFO型DJブースが登場し、カウントダウンDJはマーク・パンサー（globe）。…",
-          "source": "rest"
         }
       ]
     },
     "news": {
       "ok": true,
       "source": "rest",
-      "fetchedAt": "2026-11-29T07:15:09.798Z",
+      "fetchedAt": "2026-11-29T20:26:36.494Z",
       "posts": [
         {
           "siteId": "news",
@@ -404,7 +404,7 @@
     "mkt": {
       "ok": true,
       "source": "rest",
-      "fetchedAt": "2026-11-29T07:15:09.798Z",
+      "fetchedAt": "2026-11-29T20:26:36.494Z",
       "posts": [
         {
           "siteId": "mkt",
@@ -475,7 +475,7 @@
     "blog": {
       "ok": true,
       "source": "rest",
-      "fetchedAt": "2026-11-29T07:15:09.798Z",
+      "fetchedAt": "2026-11-29T20:26:36.494Z",
       "posts": [
         {
           "siteId": "blog",
