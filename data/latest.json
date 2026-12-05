@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-05T07:35:02.606Z",
+  "updatedAt": "2026-12-05T20:22:40.009Z",
   "posts": [
+    {
+      "siteId": "niax",
+      "title": "ホテル オリエンタル エクスプレス 鹿児島天文館で12/25限定「Christmas Dinner」を初開催！13階「BLUE KITCHEN」で5,500円",
+      "url": "https://kagoshimaniax.com/hotel-oriental-express-christmas-dinner-2026/",
+      "date": "2026-12-06T05:00:00",
+      "excerpt": "ホテル オリエンタル エクスプレス 鹿児島天文館が、2026年12月25日（金）の1日限定で、13階レストラン「BLUE KITCHEN」にて「Christmas Dinner」を初開催。料金は5,500円（税込）、完全予約制です。",
+      "source": "rest"
+    },
+    {
+      "siteId": "niax",
+      "title": "激うまサクフワ海老フライたちと頂く萩カリー「タカエビ欧風カレー」を食べずに年が越せるか！",
+      "url": "https://kagoshimaniax.com/hagicurry-ebicurry2026/",
+      "date": "2026-12-05T22:00:00",
+      "excerpt": "どうも、僕です◯┓ 毎度おなじみ萩カリーさん。２０２６年はKKBのカレーランキングにも入ってました。海外からのお客様も結構多いんだとか。 １２月の限定メニュー、やるやると聞いていたアレがやっとできたと聞いて初日に行ってき",
+      "source": "rest"
+    },
     {
       "siteId": "niax",
       "title": "山形屋「まんぷくグルメ博」めちゃうまカスタードクリームソフトに焼きそばにまぐろ丼を乱れ食い！",
@@ -82,14 +98,6 @@
       "source": "rest"
     },
     {
-      "siteId": "niax",
-      "title": "姶良市加治木町の系統用蓄電施設「NC姶良市加治木町蓄電所」で蓄電池の設置が始まる",
-      "url": "https://kagoshimaniax.com/nc-aira-kajiki-battery-2026/",
-      "date": "2026-12-03T17:00:00",
-      "excerpt": "日本蓄電池株式会社が、姶良市で開発を進めている系統用蓄電施設「NC姶良市加治木町蓄電所」に系統用蓄電池を設置しました。設置開始日は2026年11月25日で、施工は鹿屋市の株式会社鹿栄電設です。",
-      "source": "rest"
-    },
-    {
       "siteId": "news",
       "title": "【二科鹿児島支部】第１１０回記念二科展巡回鹿児島展",
       "url": "https://kagoshima.news/10552",
@@ -119,14 +127,6 @@
       "url": "https://kagoshima.news/10538",
       "date": "2026-12-03T10:11:05",
       "excerpt": "医療機関の倒産、1〜9月で過去最多。 患者の80.7%が受診前に調べる時代、クリニックの外部広報室を開始鹿児島県の診療所は1年で17施設減、人口は5年で4.8%減。「かかりつけ病院広報」開始 2026年1〜9月の医療機関",
-      "source": "rest"
-    },
-    {
-      "siteId": "niax",
-      "title": "２０２６年もそば茶屋に旨辛黒豚とうふなべが登場している！",
-      "url": "https://kagoshimaniax.com/sobachaya-umakaratohu2026/",
-      "date": "2026-12-03T10:00:00",
-      "excerpt": "どうも、僕です◯┓ 天文館のそば茶屋にデカいヒーターが登場していました。１２月１，２日あたりは結構暖かかったので稼働はしていません。くっそ暖かくなるやつですね。 限定メニューも登場していました。旨辛黒豚とうふなべ。去年に",
       "source": "rest"
     },
     {
@@ -262,8 +262,24 @@
     "niax": {
       "ok": true,
       "source": "rest",
-      "fetchedAt": "2026-12-05T07:35:02.606Z",
+      "fetchedAt": "2026-12-05T20:22:40.009Z",
       "posts": [
+        {
+          "siteId": "niax",
+          "title": "ホテル オリエンタル エクスプレス 鹿児島天文館で12/25限定「Christmas Dinner」を初開催！13階「BLUE KITCHEN」で5,500円",
+          "url": "https://kagoshimaniax.com/hotel-oriental-express-christmas-dinner-2026/",
+          "date": "2026-12-06T05:00:00",
+          "excerpt": "ホテル オリエンタル エクスプレス 鹿児島天文館が、2026年12月25日（金）の1日限定で、13階レストラン「BLUE KITCHEN」にて「Christmas Dinner」を初開催。料金は5,500円（税込）、完全予約制です。",
+          "source": "rest"
+        },
+        {
+          "siteId": "niax",
+          "title": "激うまサクフワ海老フライたちと頂く萩カリー「タカエビ欧風カレー」を食べずに年が越せるか！",
+          "url": "https://kagoshimaniax.com/hagicurry-ebicurry2026/",
+          "date": "2026-12-05T22:00:00",
+          "excerpt": "どうも、僕です◯┓ 毎度おなじみ萩カリーさん。２０２６年はKKBのカレーランキングにも入ってました。海外からのお客様も結構多いんだとか。 １２月の限定メニュー、やるやると聞いていたアレがやっとできたと聞いて初日に行ってき",
+          "source": "rest"
+        },
         {
           "siteId": "niax",
           "title": "山形屋「まんぷくグルメ博」めちゃうまカスタードクリームソフトに焼きそばにまぐろ丼を乱れ食い！",
@@ -311,29 +327,13 @@
           "date": "2026-12-03T22:00:00",
           "excerpt": "どうも、僕です◯┓ 鹿児島市西千石町、霧島温泉という温泉があります。鹿児島市にあるのに霧島温泉です。地元民から観光客まで多彩な客層がまちなか温泉って感じの場所です。 最近は火曜日の昼から夕方までメンテナンスをしています。",
           "source": "rest"
-        },
-        {
-          "siteId": "niax",
-          "title": "姶良市加治木町の系統用蓄電施設「NC姶良市加治木町蓄電所」で蓄電池の設置が始まる",
-          "url": "https://kagoshimaniax.com/nc-aira-kajiki-battery-2026/",
-          "date": "2026-12-03T17:00:00",
-          "excerpt": "日本蓄電池株式会社が、姶良市で開発を進めている系統用蓄電施設「NC姶良市加治木町蓄電所」に系統用蓄電池を設置しました。設置開始日は2026年11月25日で、施工は鹿屋市の株式会社鹿栄電設です。",
-          "source": "rest"
-        },
-        {
-          "siteId": "niax",
-          "title": "２０２６年もそば茶屋に旨辛黒豚とうふなべが登場している！",
-          "url": "https://kagoshimaniax.com/sobachaya-umakaratohu2026/",
-          "date": "2026-12-03T10:00:00",
-          "excerpt": "どうも、僕です◯┓ 天文館のそば茶屋にデカいヒーターが登場していました。１２月１，２日あたりは結構暖かかったので稼働はしていません。くっそ暖かくなるやつですね。 限定メニューも登場していました。旨辛黒豚とうふなべ。去年に",
-          "source": "rest"
         }
       ]
     },
     "news": {
       "ok": true,
       "source": "rest",
-      "fetchedAt": "2026-12-05T07:35:02.606Z",
+      "fetchedAt": "2026-12-05T20:22:40.009Z",
       "posts": [
         {
           "siteId": "news",
@@ -404,7 +404,7 @@
     "mkt": {
       "ok": true,
       "source": "rest",
-      "fetchedAt": "2026-12-05T07:35:02.606Z",
+      "fetchedAt": "2026-12-05T20:22:40.009Z",
       "posts": [
         {
           "siteId": "mkt",
@@ -475,7 +475,7 @@
     "blog": {
       "ok": true,
       "source": "rest",
-      "fetchedAt": "2026-12-05T07:35:02.606Z",
+      "fetchedAt": "2026-12-05T20:22:40.009Z",
       "posts": [
         {
           "siteId": "blog",
