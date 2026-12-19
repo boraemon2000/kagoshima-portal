@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-19T04:59:41.753Z",
+  "updatedAt": "2026-12-19T11:55:04.377Z",
   "posts": [
+    {
+      "siteId": "niax",
+      "title": "【霧島市】観光施設の年末年始の休業まとめ2026-2027｜霧島温泉市場は12/30〜1/2がお休み",
+      "url": "https://kagoshimaniax.com/kirishima-nenmatsunenshi-kanko-2026-2027/",
+      "date": "2026-12-19T17:00:00",
+      "excerpt": "霧島市が公開した観光施設などの年末年始の休業日をまとめました。霧島温泉市場（霧島温泉観光案内所）は、2026年12月30日（水）から2027年1月2日（土）まで休業です。",
+      "source": "rest"
+    },
     {
       "siteId": "niax",
       "title": "大黒町「虎っ鶏屋 IL PACIOCCONE」でおしゃボリュームガパオライスとプリン！",
@@ -111,14 +119,6 @@
       "url": "https://kagoshimaniax.com/tenmonkan-tuukoudome/",
       "date": "2026-12-17T22:00:00",
       "excerpt": "天文館の新アーケード工事に伴い、電車通りの文化通りから松山通りまで約200mが夜間通行止めになります。全面通行止めは12月22日から1月14日の日曜〜木曜、22時〜翌6時。市電と路線バスは通常運行です。",
-      "source": "rest"
-    },
-    {
-      "siteId": "niax",
-      "title": "【福袋２０２７】ガストのHAPPY BAGは2,000円で食事券2,000円分つき！12/22から店頭販売",
-      "url": "https://kagoshimaniax.com/fukubukuro2027-gusto/",
-      "date": "2026-12-17T17:00:00",
-      "excerpt": "こんにちは！カゴシマニアックス編集部です。 ファミリーレストラン「ガスト」の福袋「HAPPY BAG」が、2026年12月22日（火）から店頭で販売されます。価格は2,000円（税込）で、すかいらーくグループのお食事優待",
       "source": "rest"
     },
     {
@@ -262,8 +262,16 @@
     "niax": {
       "ok": true,
       "source": "rest",
-      "fetchedAt": "2026-12-19T04:59:41.753Z",
+      "fetchedAt": "2026-12-19T11:55:04.377Z",
       "posts": [
+        {
+          "siteId": "niax",
+          "title": "【霧島市】観光施設の年末年始の休業まとめ2026-2027｜霧島温泉市場は12/30〜1/2がお休み",
+          "url": "https://kagoshimaniax.com/kirishima-nenmatsunenshi-kanko-2026-2027/",
+          "date": "2026-12-19T17:00:00",
+          "excerpt": "霧島市が公開した観光施設などの年末年始の休業日をまとめました。霧島温泉市場（霧島温泉観光案内所）は、2026年12月30日（水）から2027年1月2日（土）まで休業です。",
+          "source": "rest"
+        },
         {
           "siteId": "niax",
           "title": "大黒町「虎っ鶏屋 IL PACIOCCONE」でおしゃボリュームガパオライスとプリン！",
@@ -319,21 +327,13 @@
           "date": "2026-12-17T22:00:00",
           "excerpt": "天文館の新アーケード工事に伴い、電車通りの文化通りから松山通りまで約200mが夜間通行止めになります。全面通行止めは12月22日から1月14日の日曜〜木曜、22時〜翌6時。市電と路線バスは通常運行です。",
           "source": "rest"
-        },
-        {
-          "siteId": "niax",
-          "title": "【福袋２０２７】ガストのHAPPY BAGは2,000円で食事券2,000円分つき！12/22から店頭販売",
-          "url": "https://kagoshimaniax.com/fukubukuro2027-gusto/",
-          "date": "2026-12-17T17:00:00",
-          "excerpt": "こんにちは！カゴシマニアックス編集部です。 ファミリーレストラン「ガスト」の福袋「HAPPY BAG」が、2026年12月22日（火）から店頭で販売されます。価格は2,000円（税込）で、すかいらーくグループのお食事優待",
-          "source": "rest"
         }
       ]
     },
     "news": {
       "ok": true,
       "source": "rest",
-      "fetchedAt": "2026-12-19T04:59:41.753Z",
+      "fetchedAt": "2026-12-19T11:55:04.377Z",
       "posts": [
         {
           "siteId": "news",
@@ -404,7 +404,7 @@
     "mkt": {
       "ok": true,
       "source": "rest",
-      "fetchedAt": "2026-12-19T04:59:41.753Z",
+      "fetchedAt": "2026-12-19T11:55:04.377Z",
       "posts": [
         {
           "siteId": "mkt",
@@ -475,7 +475,7 @@
     "blog": {
       "ok": true,
       "source": "rest",
-      "fetchedAt": "2026-12-19T04:59:41.753Z",
+      "fetchedAt": "2026-12-19T11:55:04.377Z",
       "posts": [
         {
           "siteId": "blog",
