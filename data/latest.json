@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-30T14:09:08.238Z",
+  "updatedAt": "2026-12-30T23:32:10.955Z",
   "posts": [
+    {
+      "siteId": "niax",
+      "title": "【福袋２０２７】クラフトハートトーカイの福袋は3,300円の4種！鹿児島は鹿屋と川内",
+      "url": "https://kagoshimaniax.com/fukubukuro2027-crafthearttokai/",
+      "date": "2026-12-31T06:00:00",
+      "excerpt": "こんにちは！カゴシマニアックス編集部です。 手芸専門店クラフトハートトーカイの2027年 新春クラフト福袋は、人気の4種が各3,300円（税込）。価格は昨年から据え置きです。2026年12月21日（月）から一部店舗で先行",
+      "source": "rest"
+    },
+    {
+      "siteId": "niax",
+      "title": "２０２６年も城山ストア惣菜バイキングで唐揚げを乱れ食う人生でした。",
+      "url": "https://kagoshimaniax.com/shiroyamastore2026/",
+      "date": "2026-12-30T23:59:00",
+      "excerpt": "どうも、僕です◯┓ ２０２６、年の瀬ですね。今年通ったあちこちを振り返っているのですが、やり始めたらキリがなくなりました。ずっとこれをやっていると思います。 さて、今回は城山ストア、フレッセ厚生市場さん。日曜日など昼から",
+      "source": "rest"
+    },
     {
       "siteId": "niax",
       "title": "２０２６年に鹿児島にオープンしたお店・施設総まとめ！１月から１２月まで月別に一覧",
@@ -63,22 +79,6 @@
       "url": "https://kagoshima.blog/kagoshima-2026-12-30-soshuhen-yasumi/",
       "date": "2026-12-30T09:00:00",
       "excerpt": "・霧島市の観光施設の年末年始休業 ・霧島神宮アクセスバスは1/1〜3運休 ・霧島市のスポーツ施設の年末年始休館",
-      "source": "rest"
-    },
-    {
-      "siteId": "niax",
-      "title": "【福袋２０２７】ドン・キホーテの初売り福袋は元日から！家電など約300種類、鹿児島は6店舗",
-      "url": "https://kagoshimaniax.com/fukubukuro2027-donki/",
-      "date": "2026-12-30T06:00:00",
-      "excerpt": "こんにちは！カゴシマニアックス編集部です。 ドン・キホーテの2027年の初売り福袋が発表されました。2027年1月1日（金）から販売が始まります。ドン・キホーテとMEGAドン・キホーテを合わせて約300種類（約400店舗",
-      "source": "rest"
-    },
-    {
-      "siteId": "niax",
-      "title": "【大晦日】天文館のカウントダウン「SPACE DISCO」は21時から！タイムテーブル・出店・注意点まとめ",
-      "url": "https://kagoshimaniax.com/spacedisco2026-timetable/",
-      "date": "2026-12-30T03:00:00",
-      "excerpt": "12月31日21時から、センテラス天文館1Fで「SPACE DISCO COUNTDOWN KAGOSHIMA 2026→2027」。出演時刻、鏡開きと振る舞い焼酎、出店、来る前に知っておきたい注意点をまとめました。",
       "source": "rest"
     },
     {
@@ -262,8 +262,24 @@
     "niax": {
       "ok": true,
       "source": "rest",
-      "fetchedAt": "2026-12-30T14:09:08.238Z",
+      "fetchedAt": "2026-12-30T23:32:10.955Z",
       "posts": [
+        {
+          "siteId": "niax",
+          "title": "【福袋２０２７】クラフトハートトーカイの福袋は3,300円の4種！鹿児島は鹿屋と川内",
+          "url": "https://kagoshimaniax.com/fukubukuro2027-crafthearttokai/",
+          "date": "2026-12-31T06:00:00",
+          "excerpt": "こんにちは！カゴシマニアックス編集部です。 手芸専門店クラフトハートトーカイの2027年 新春クラフト福袋は、人気の4種が各3,300円（税込）。価格は昨年から据え置きです。2026年12月21日（月）から一部店舗で先行",
+          "source": "rest"
+        },
+        {
+          "siteId": "niax",
+          "title": "２０２６年も城山ストア惣菜バイキングで唐揚げを乱れ食う人生でした。",
+          "url": "https://kagoshimaniax.com/shiroyamastore2026/",
+          "date": "2026-12-30T23:59:00",
+          "excerpt": "どうも、僕です◯┓ ２０２６、年の瀬ですね。今年通ったあちこちを振り返っているのですが、やり始めたらキリがなくなりました。ずっとこれをやっていると思います。 さて、今回は城山ストア、フレッセ厚生市場さん。日曜日など昼から",
+          "source": "rest"
+        },
         {
           "siteId": "niax",
           "title": "２０２６年に鹿児島にオープンしたお店・施設総まとめ！１月から１２月まで月別に一覧",
@@ -311,29 +327,13 @@
           "date": "2026-12-30T09:00:00",
           "excerpt": "こんにちは！カゴシマニアックス編集部です。 モバイルバッテリーや充電器でおなじみのAnkerから、2027年の福袋「Anker Happy Box」が出ます。価格は15,000円（税込）。鹿児島では、Anker Stor",
           "source": "rest"
-        },
-        {
-          "siteId": "niax",
-          "title": "【福袋２０２７】ドン・キホーテの初売り福袋は元日から！家電など約300種類、鹿児島は6店舗",
-          "url": "https://kagoshimaniax.com/fukubukuro2027-donki/",
-          "date": "2026-12-30T06:00:00",
-          "excerpt": "こんにちは！カゴシマニアックス編集部です。 ドン・キホーテの2027年の初売り福袋が発表されました。2027年1月1日（金）から販売が始まります。ドン・キホーテとMEGAドン・キホーテを合わせて約300種類（約400店舗",
-          "source": "rest"
-        },
-        {
-          "siteId": "niax",
-          "title": "【大晦日】天文館のカウントダウン「SPACE DISCO」は21時から！タイムテーブル・出店・注意点まとめ",
-          "url": "https://kagoshimaniax.com/spacedisco2026-timetable/",
-          "date": "2026-12-30T03:00:00",
-          "excerpt": "12月31日21時から、センテラス天文館1Fで「SPACE DISCO COUNTDOWN KAGOSHIMA 2026→2027」。出演時刻、鏡開きと振る舞い焼酎、出店、来る前に知っておきたい注意点をまとめました。",
-          "source": "rest"
         }
       ]
     },
     "news": {
       "ok": true,
       "source": "rest",
-      "fetchedAt": "2026-12-30T14:09:08.238Z",
+      "fetchedAt": "2026-12-30T23:32:10.955Z",
       "posts": [
         {
           "siteId": "news",
@@ -404,7 +404,7 @@
     "mkt": {
       "ok": true,
       "source": "rest",
-      "fetchedAt": "2026-12-30T14:09:08.238Z",
+      "fetchedAt": "2026-12-30T23:32:10.955Z",
       "posts": [
         {
           "siteId": "mkt",
@@ -475,7 +475,7 @@
     "blog": {
       "ok": true,
       "source": "rest",
-      "fetchedAt": "2026-12-30T14:09:08.238Z",
+      "fetchedAt": "2026-12-30T23:32:10.955Z",
       "posts": [
         {
           "siteId": "blog",
