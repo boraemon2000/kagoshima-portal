@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T05:57:19.754Z",
+  "updatedAt": "2027-01-02T13:32:22.350Z",
   "posts": [
     {
       "siteId": "mkt",
@@ -262,7 +262,7 @@
     "niax": {
       "ok": true,
       "source": "rest",
-      "fetchedAt": "2027-01-02T05:57:19.754Z",
+      "fetchedAt": "2027-01-02T13:32:22.350Z",
       "posts": [
         {
           "siteId": "niax",
@@ -333,7 +333,7 @@
     "news": {
       "ok": true,
       "source": "rest",
-      "fetchedAt": "2027-01-02T05:57:19.754Z",
+      "fetchedAt": "2027-01-02T13:32:22.350Z",
       "posts": [
         {
           "siteId": "news",
@@ -404,7 +404,7 @@
     "mkt": {
       "ok": true,
       "source": "rest",
-      "fetchedAt": "2027-01-02T05:57:19.754Z",
+      "fetchedAt": "2027-01-02T13:32:22.350Z",
       "posts": [
         {
           "siteId": "mkt",
@@ -475,7 +475,7 @@
     "blog": {
       "ok": true,
       "source": "rest",
-      "fetchedAt": "2027-01-02T05:57:19.754Z",
+      "fetchedAt": "2027-01-02T13:32:22.350Z",
       "posts": [
         {
           "siteId": "blog",
